@@ -1,0 +1,49 @@
+.mainbg {
+    background-color: #3e4c59;
+    height: 100%;
+    background-size: cover;
+
+}
+
+.mainpara {
+    color: #cced00;
+    font-weight: 700;
+    font-size: 30px;
+    font-family: "Roboto";
+}
+
+.mainhead {
+    color: white;
+    font-weight: 700;
+    font-size: 46px;
+    font-family: "Roboto";
+}
+
+.cardcont {
+    background-color: #323f4b;
+    border-radius: 5px;
+}
+
+.cardimg {
+    height: 35vh;
+    width: 100%;
+}
+
+.cardpara {
+    color: #9aa5b1;
+    font-size: 23px;
+}
+
+.cardhead {
+    color: white;
+    font-size: 44px;
+    font-family: "Roboto";
+}
+
+.cardlink {
+    color: #cced00;
+    font-family: "Roboto";
+    font-weight: 600;
+    padding-bottom: 5px;
+
+}
